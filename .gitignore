@@ -1,0 +1,27 @@
+# Python 編譯快取與暫存檔
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虛擬環境
+.venv/
+venv/
+ENV/
+env/
+
+# 環境變數設定檔
+.env
+
+# 測試結果與效能資料
+iperf_results.csv
+iperf_latency_results.csv
+
+# 系統 Bug 報告
+bugreport-*.zip
+
+# Dataset 相關檔案
+dataset*.txt
+leader_dataset.txt
+
+# 日誌檔
+*.log
