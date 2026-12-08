@@ -10,6 +10,7 @@
 | 檔案／資料夾路徑 | 說明 |
 | :--- | :--- |
 | `thread_network.py` | 選單式主程式，提供建立網路、效能測試（iperf3/ping6）、Wi-Fi/BT開關、CPU頻率調整與 Bugreport 抓取等整合功能 |
+| `testcases/thread_automation.py` | Thread 自動化共用模組（ADB／Docker 裝置列舉、ot-ctl 指令、Leader/Child 設定、ping6／iperf3 測試），供 `testcases/1.1.py` import；內容與根目錄 `thread_network.py` 相同 |
 | `bugreport/capture_bugreport.py` | 自動化擷取 Android 裝置 Bugreport 腳本（先將 logcat buffer 調整至 16M 後抓取） |
 | `iperf/1.4.py` | 整合 ot-ctl 設定 Thread 網路，並透過 tmux 開啟 4 分割視窗執行 iperf 效能測試與監控的自動化腳本 |
 | `iperf/iperf_test_minimal.py` | 無需 tmux 依賴的 iperf 測試腳本，改為直接透過 Python 背景程序（subprocess）管理與監控測試 |
